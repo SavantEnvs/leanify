@@ -1,0 +1,4 @@
+<root>
+  <child attr="value">   some text   </child>
+  <empty></empty>
+</root>

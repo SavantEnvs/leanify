@@ -1,0 +1,11 @@
+project: savantenvs/leanify
+target: leanify_dispatch
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/leanify_dispatch/testsuite
+
+cmds:
+  - cmd: /mayhem/leanify_dispatch
+    libfuzzer: true
+    timeout: 30
